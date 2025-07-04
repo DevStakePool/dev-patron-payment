@@ -20,7 +20,7 @@ public class CsvReaderService {
 
             for (CSVRecord record : csvParser) {
                 log.debug("Record: {}", record.stream().toList());
-                patrons.add(new Patron(record.get(0), Long.parseLong(record.get(1).trim())));
+                patrons.add(new Patron(record.get(0), Double.parseDouble(record.get(1).trim())));
             }
 
             return patrons;
